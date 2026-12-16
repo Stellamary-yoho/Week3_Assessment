@@ -1,0 +1,11 @@
+1. Dropout:
+Dropout randomly disables some neurons during training.
+It helps prevent overfitting.
+
+2. Batch Normalization:
+BatchNorm normalizes layer inputs during training.
+It helps make training more stable.
+
+3. Early Stopping:
+Early stopping monitors validation performance.
+It stops training when validation performance stops improving.

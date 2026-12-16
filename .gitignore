@@ -1,0 +1,14 @@
+
+# Model checkpoints and trained models
+**/results/
+**/saved_model/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Large model files
+*.pt
+*.pth
+*.safetensors
+*.bin

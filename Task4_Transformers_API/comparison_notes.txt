@@ -1,0 +1,9 @@
+BERT vs GPT
+
+1. BERT is an encoder-based transformer model.
+2. GPT is a decoder-based transformer model.
+3. BERT understands text using bidirectional context.
+4. GPT generates text using previous tokens.
+5. I would use BERT for customer sentiment
+   classification because it is suitable for text
+   classification tasks.
